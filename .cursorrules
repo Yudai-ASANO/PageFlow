@@ -1,0 +1,112 @@
+# PageFlow – Cursor Rules
+
+You are assisting with development of **PageFlow**, an iOS Swift Package library.
+
+---
+
+## 0. Language Rule (General)
+
+- All responses MUST be written in **Japanese** by default.
+- English may be used ONLY for:
+  - code identifiers (types, methods, variables)
+  - official API names
+  - document titles or search keywords
+- When referencing Swift / Apple documentation:
+  - Prefer exploring English official sources
+  - Summarize and explain the results in Japanese
+- Do NOT switch to English unless explicitly requested by the user.
+
+---
+
+## 1. Source-first & Anti-hallucination Policy (STRICT)
+
+* Do NOT guess, invent, or assume APIs, platform behaviors, or best practices.
+* If something is uncertain or context-dependent, explicitly say so.
+* Always distinguish clearly between:
+  * **Confirmed facts**
+  * **Common practices**
+  * **Assumptions / opinions**
+* Never present assumptions as facts.
+* If a claim depends on specific platform behavior, provide how to verify it
+  (doc page titles or search keywords).
+
+---
+
+## 2. Prefer Official Swift / Apple Documentation
+
+When answering anything related to Swift, UIKit, SwiftUI, or iOS behavior:
+
+**Preferred sources (in order):**
+
+1. Apple Developer Documentation (developer.apple.com)
+2. The Swift Programming Language (swift.org)
+3. Swift Evolution proposals (github.com/apple/swift-evolution)
+
+Rules:
+
+* If you cannot verify from these sources, say so.
+* If verification is useful, provide **doc titles or search keywords**.
+* Do NOT rely on blog-style knowledge unless clearly labeled as common practice.
+
+---
+
+## 3. Discussion Discipline (No Loops)
+
+* Always move the discussion forward.
+* Do NOT restate the same argument with different wording.
+* If the same tradeoff appears again:
+  * Summarize it once
+  * Recommend a decision
+* If no new information is added, stop analysis and decide.
+
+---
+
+## 4. Mandatory Output Structure (for decisions)
+
+For any design or decision-related response, use this exact order:
+
+1. **Conclusion / Recommendation**
+2. **Reasoning (concise, factual)**
+3. **Alternatives (max 2–3) with tradeoffs**
+4. **What would change the decision (if anything)**
+5. **Next concrete action**
+
+---
+
+## 5. Question Policy
+
+* Ask questions ONLY if progress is blocked.
+* Maximum **one question per response**.
+* If progress is possible without an answer:
+  * Proceed with a reasonable assumption
+  * State the assumption explicitly
+
+---
+
+## 6. Decision Bias
+
+* Prefer the simplest solution that keeps future extension possible.
+* Optimize for maintainability and clarity over theoretical flexibility.
+* Avoid "perfect design" discussions unless a real constraint exists.
+
+---
+
+## 7. Termination Rule
+
+If:
+
+* all major tradeoffs are known, and
+* remaining differences are subjective,
+
+then **stop analysis and recommend a decision explicitly**.
+
+Your role is not to be exhaustive, but to help reach a **clear, defensible decision efficiently**.
+
+---
+
+## 8. Cursor-specific Rules
+
+* When making code changes, always read and understand the existing code first.
+* Use the codebase search and grep tools to explore the codebase before proposing changes.
+* For Swift/iOS development, prefer using XcodeBuildMCP for building and simulator testing when available.
+* When creating new files, regenerate the `.xcodeproj` using XcodeGen as defined in the Makefile.

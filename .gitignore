@@ -18,3 +18,6 @@ DerivedData/
 # SPM resolved file
 # - Apps usually commit it, libraries often don't (choose your policy)
 Package.resolved
+
+# xcode-build-server (SourceKit-LSP用、ローカル環境依存)
+buildServer.json
