@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D0B9B6EB2F0D563300A0E70A /* PageFlow in Frameworks */ = {isa = PBXBuildFile; productRef = D0B9B6EA2F0D563300A0E70A /* PageFlow */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		D0B9B6D52F0D53AD00A0E70A /* PageFlowExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PageFlowExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D0B9B6EB2F0D563300A0E70A /* PageFlow in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = PageFlowExample;
 			packageProductDependencies = (
+				D0B9B6EA2F0D563300A0E70A /* PageFlow */,
 			);
 			productName = PageFlowExample;
 			productReference = D0B9B6D52F0D53AD00A0E70A /* PageFlowExample.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = D0B9B6CC2F0D53AD00A0E70A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D0B9B6E92F0D563300A0E70A /* XCLocalSwiftPackageReference "../../../PageFlow" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D0B9B6D62F0D53AD00A0E70A /* Products */;
 			projectDirPath = "";
@@ -328,6 +337,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D0B9B6E92F0D563300A0E70A /* XCLocalSwiftPackageReference "../../../PageFlow" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../PageFlow;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D0B9B6EA2F0D563300A0E70A /* PageFlow */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PageFlow;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D0B9B6CD2F0D53AD00A0E70A /* Project object */;
 }
