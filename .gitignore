@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# SwiftPM build artifacts
+.build/
+.swiftpm/
+
+# Xcode user settings (do not commit)
+xcuserdata/
+*.xcuserstate
+
+# Xcode build artifacts
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# SPM resolved file
+# - Apps usually commit it, libraries often don't (choose your policy)
+Package.resolved
