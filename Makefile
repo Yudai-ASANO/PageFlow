@@ -56,6 +56,22 @@ clean:
 	rm -rf .build
 
 # =============================================================================
+# コードフォーマット
+# =============================================================================
+
+## 全てのSwiftファイルをフォーマット
+format:
+	@echo "🎨 Swiftファイルをフォーマット中..."
+	@xcrun swift-format format --in-place --recursive Sources Tests Example
+	@echo "✅ フォーマット完了"
+
+## フォーマットチェック（CI用・変更は行わない）
+format-check:
+	@echo "🔍 フォーマットをチェック中..."
+	@xcrun swift-format lint --recursive Sources Tests Example
+	@echo "✅ フォーマットチェック完了"
+
+# =============================================================================
 # ヘルプ
 # =============================================================================
 
@@ -75,7 +91,11 @@ help:
 	@echo "  make test         - テストを実行"
 	@echo "  make clean        - ビルド成果物を削除"
 	@echo ""
+	@echo "コードフォーマット:"
+	@echo "  make format       - 全Swiftファイルをフォーマット"
+	@echo "  make format-check - フォーマットチェック（CI用）"
+	@echo ""
 	@echo "その他:"
 	@echo "  make help         - このヘルプを表示"
 
-.PHONY: open open-example bootstrap setup setup-lsp build test clean help
+.PHONY: open open-example bootstrap setup setup-lsp build test clean format format-check help

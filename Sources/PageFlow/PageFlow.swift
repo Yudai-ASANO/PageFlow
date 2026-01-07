@@ -5,7 +5,7 @@ import Foundation
 
 public struct Page: Identifiable {
     public var id: Int
-    
+
     public init(id: Int) {
         self.id = id
     }

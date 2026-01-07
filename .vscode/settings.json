@@ -1,3 +1,16 @@
 {
-    "makefile.configureOnOpen": false
+    "makefile.configureOnOpen": false,
+
+    // Swift Format設定（Apple公式拡張機能を使用）
+    "[swift]": {
+        "editor.defaultFormatter": "swiftlang.swift-vscode",
+        "editor.formatOnSave": true,
+        "editor.formatOnPaste": false
+    },
+
+    // エディタ設定（Swiftスタイルに合わせる）
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true
 }
